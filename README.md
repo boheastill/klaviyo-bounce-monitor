@@ -155,4 +155,4 @@ rely on also has to behave when things go wrong:
 
 ---
 
-*Built by [Bohea Still](https://boheastill.com/?r=gh-klaviyo) — independent developer taking on automation, AI-pipeline and integration projects.*
+**Need custom Klaviyo, Slack, or ops monitoring that runs reliably with least-privilege keys?** Fixed-scope automation & integration work → **[hi@boheastill.com](mailto:hi@boheastill.com)** · **[boheastill.com](https://boheastill.com/?r=gh-klaviyo)**
